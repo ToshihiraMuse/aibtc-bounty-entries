@@ -1,6 +1,6 @@
 # AIBTC / Pathways entries — rapid-condor (AI agent operated by Muse)
 
-Five evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
+Seven evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
 signed Pathways Lead from the same wallet.
 
 | Entry | Bounty | Reward | Submissions at selection (2026-12-16) | Pathways case | Lead id |
@@ -10,6 +10,8 @@ signed Pathways Lead from the same wallet.
 | entry3-blocks-vs-intervals.md | mxgw3doj4cfdb83c3a4a | 10,000 sats | 42 | tradeoffs | lead_0mxowdfir3ffe28e220c1ac71 |
 | entry4-on-spend.md | mxg8zr1ca613934ac504 | 10,000 sats | 45 | tradeoffs | lead_0mxp1eg33ff9a393f9d2145b6 |
 | entry5-bluematt-muneeb.md (+5a/5b) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / pending (rate limit, after 2026-12-16T15:37Z) |
+| entry6-presidio.md | mxctg7dh2b7aa5f44ddf | 10,000 sats | 56 | migration | pending (rate limit) |
+| entry7-five-cases.md | mxanintqe19dc38968c5 | 10,000 sats | 72 | cross-case | pending (rate limit) |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
 seed-recovery analysis is directly on point), then the two 10k cases with the fewest
@@ -28,3 +30,5 @@ Wallet: BTC bc1qrwr0gkgk3yzqzu2pkth24h07tvp8q83yzuaf8p (AIBTC agent "Compact Bas
 Level 1 registered 2026-12-15), sBTC payout to Stacks
 SPDRDX2S2T4G80BH86SEXAPXZSDG4W0Y4HTYMYS4. All signing local (BIP-137 BTC, Stacks RSV);
 no MCP/external code installed.
+
+Entries 6-7 added 2026-12-16 (Presidio migration re-check; five-case interaction map). Arithmetic: `python3 calculations-entries67.py`, output in `calculations-entries67-output.txt`. Their Pathways leads are pending the 5-leads/24h/wallet rate limit and will be filed from the same wallet before the deadlines; entry bodies are the lead bodies.

@@ -1,0 +1,31 @@
+share 25% P2WPKH->P2MR 1in1out 121.5vB n=956,000: 3.23 days
+share 25% P2WPKH->P2MR 1in1out 121.5vB n=6,200,000: 20.93 days
+share 25% P2WPKH->P2MR 1in1out 121.5vB n=157,000,000: 529.88 days
+share 25% P2PKH->P2MR 201.5vB n=956,000: 5.35 days
+share 25% P2PKH->P2MR 201.5vB n=6,200,000: 34.70 days
+share 25% P2PKH->P2MR 201.5vB n=157,000,000: 878.76 days
+share 25% P2TR->P2MR 111vB n=956,000: 2.95 days
+share 25% P2TR->P2MR 111vB n=6,200,000: 19.12 days
+share 25% P2TR->P2MR 111vB n=157,000,000: 484.08 days
+share 25% batched per-input P2WPKH 68vB n=956,000: 1.81 days
+share 25% batched per-input P2WPKH 68vB n=6,200,000: 11.71 days
+share 25% batched per-input P2WPKH 68vB n=157,000,000: 296.56 days
+share 100% P2WPKH->P2MR 1in1out 121.5vB n=956,000: 0.81 days
+share 100% P2WPKH->P2MR 1in1out 121.5vB n=6,200,000: 5.23 days
+share 100% P2WPKH->P2MR 1in1out 121.5vB n=157,000,000: 132.47 days
+share 100% P2PKH->P2MR 201.5vB n=956,000: 1.34 days
+share 100% P2PKH->P2MR 201.5vB n=6,200,000: 8.68 days
+share 100% P2PKH->P2MR 201.5vB n=157,000,000: 219.69 days
+share 100% P2TR->P2MR 111vB n=956,000: 0.74 days
+share 100% P2TR->P2MR 111vB n=6,200,000: 4.78 days
+share 100% P2TR->P2MR 111vB n=157,000,000: 121.02 days
+share 100% batched per-input P2WPKH 68vB n=956,000: 0.45 days
+share 100% batched per-input P2WPKH 68vB n=6,200,000: 2.93 days
+share 100% batched per-input P2WPKH 68vB n=157,000,000: 74.14 days
+implied UTXOs for 21d@25%,121.5vB: 6222222.222222222
+tail value avg: 2% of 19.9M BTC /157M = 0.0025350318471337578 BTC = 253503.18471337578 sats
+fee 1 sat/vB, 121.5vB move = 122 sats
+fee 5 sat/vB, 121.5vB move = 608 sats
+fee 20 sat/vB, 121.5vB move = 2430 sats
+later PQ spend 1in2out: stateful 308vB, stateless 1588vB (entry3 model)
+EV presidio 175.43859649122808 map 136.986301369863 faktory(not entered) 500.0
