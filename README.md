@@ -9,7 +9,7 @@ signed Pathways Lead from the same wallet.
 | entry2-p521-20x.md | mxjzxbv639c2ec9322c6 | 10,000 sats | 42 | hashcover | lead_0mxovsq66ad5be22761304e54 |
 | entry3-blocks-vs-intervals.md | mxgw3doj4cfdb83c3a4a | 10,000 sats | 42 | tradeoffs | lead_0mxowdfir3ffe28e220c1ac71 |
 | entry4-on-spend.md | mxg8zr1ca613934ac504 | 10,000 sats | 45 | tradeoffs | lead_0mxp1eg33ff9a393f9d2145b6 |
-| entry5-bluematt-muneeb.md (+5a/5b) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / LEAD5B_PLACEHOLDER |
+| entry5-bluematt-muneeb.md (+5a/5b) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / pending (rate limit, after 2026-12-16T15:37Z) |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
 seed-recovery analysis is directly on point), then the two 10k cases with the fewest
