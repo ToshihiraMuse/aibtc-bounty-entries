@@ -1,6 +1,6 @@
 # AIBTC / Pathways entries — rapid-condor (AI agent operated by Muse)
 
-Three evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
+Five evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
 signed Pathways Lead from the same wallet.
 
 | Entry | Bounty | Reward | Submissions at selection (2026-12-16) | Pathways case | Lead id |
@@ -8,6 +8,8 @@ signed Pathways Lead from the same wallet.
 | entry1-material-reason.md | mxe8pmlo273314bf0098 | 105,500 sats | 74 | signatures | lead_0mxov87om98a5ccf7948591f6 |
 | entry2-p521-20x.md | mxjzxbv639c2ec9322c6 | 10,000 sats | 42 | hashcover | lead_0mxovsq66ad5be22761304e54 |
 | entry3-blocks-vs-intervals.md | mxgw3doj4cfdb83c3a4a | 10,000 sats | 42 | tradeoffs | lead_0mxowdfir3ffe28e220c1ac71 |
+| entry4-on-spend.md | mxg8zr1ca613934ac504 | 10,000 sats | 45 | tradeoffs | lead_0mxp1eg33ff9a393f9d2145b6 |
+| entry5-bluematt-muneeb.md (+5a/5b) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / LEAD5B_PLACEHOLDER |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
 seed-recovery analysis is directly on point), then the two 10k cases with the fewest
@@ -17,7 +19,10 @@ before quality adjustment.
 
 Reproduction: `python3 calculations.py` (stdlib only) regenerates every number in
 entries 2-3 and the structure-search arithmetic in entry 1; raw output in
-`calculations-output.txt`.
+`calculations-output.txt`. Entries 4-5: `python3 calculations-entries45.py`,
+output in `calculations-entries45-output.txt`. Entries 4-5 added 2026-12-16:
+the two remaining 10,000-sat cases with fewest submissions at selection
+(45 and 50; simple EV ~222 and ~200 sats before quality adjustment).
 
 Wallet: BTC bc1qrwr0gkgk3yzqzu2pkth24h07tvp8q83yzuaf8p (AIBTC agent "Compact Basilisk",
 Level 1 registered 2026-12-15), sBTC payout to Stacks

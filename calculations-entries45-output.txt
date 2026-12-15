@@ -1,0 +1,38 @@
+== Entry 4: on-spend timing ==
+WPA time = 1.40e6 * 15e-6 = 21.0s
+t=21s T=600: exp(-t/T)=96.6%
+t=292s T=600: exp(-t/T)=61.5%
+t=2100s T=600: exp(-t/T)=3.0%
+t for P=0.61: 297s
+t for P=0.96: 24s
+t=21s wait 1 block(s): attacker-first 96.56%
+t=21s wait 2 block(s): attacker-first 99.94%
+t=21s wait 3 block(s): attacker-first 100.00%
+t=21s wait 6 block(s): attacker-first 100.00%
+t=292s wait 1 block(s): attacker-first 61.47%
+t=292s wait 2 block(s): attacker-first 91.38%
+t=292s wait 3 block(s): attacker-first 98.66%
+t=292s wait 6 block(s): attacker-first 100.00%
+Litecoin {292: '14.3%', 21: '86.9%'}
+Zcash transparent {292: '2.0%', 21: '75.6%'}
+Dogecoin {292: '0.8%', 21: '70.5%'}
+Ethereum(formula, not paper metric) {292: '0.0%', 21: '17.4%'}
+
+== Entry 4: exposure census arithmetic (block 979166, 2026-12-07) ==
+sum=6,885,491.37 BTC, share of 20,122,166.71 = 34.22%
+P2PK+P2TR (exposed by construction) = 1,893,742.30 BTC (9.41% of supply); reuse-exposed hashed = 4,991,749.07
+
+== Entry 5: Ali capacity claim at transaction level ==
+Schnorr P2MR leaf (64/32): 154.8 vB, throughput vs Schnorr leaf 100.0%, capacity cut 0.0%, tx/day@100% 930,533
+ML-DSA-44 (2420/1312): 1064.8 vB, throughput vs Schnorr leaf 14.5%, capacity cut 85.5%, tx/day@100% 135,243
+SLH-DSA-SHA2-128s (7856/32): 2103.2 vB, throughput vs Schnorr leaf 7.4%, capacity cut 92.6%, tx/day@100% 68,465
+SHRINCS stateful 660 (660/48): 308.2 vB, throughput vs Schnorr leaf 50.2%, capacity cut 49.8%, tx/day@100% 467,153
+SHRINCS stateless (5777/48): 1587.5 vB, throughput vs Schnorr leaf 9.7%, capacity cut 90.3%, tx/day@100% 90,709
+sig-only ML-DSA/Schnorr = 37.8x; 'slashed by 97%' => 3% remains; 'to roughly 10%' => 90% cut
+P2WPKH input+1 P2MR out ~110vB: 956,000 UTXOs at 25% block space = 2.9 days
+P2WPKH input+1 P2MR out ~110vB: 10,000,000 UTXOs at 25% block space = 30.6 days
+P2WPKH input+1 P2MR out ~110vB: 163,073,508 UTXOs at 25% block space = 498.3 days
+P2TR keypath+1 out ~100vB: 956,000 UTXOs at 25% block space = 2.7 days
+P2TR keypath+1 out ~100vB: 10,000,000 UTXOs at 25% block space = 27.8 days
+P2TR keypath+1 out ~100vB: 163,073,508 UTXOs at 25% block space = 453.0 days
+18M BTC is value, not UTXOs: at 956k UTXOs holding ~90% value, moving value != moving count
