@@ -1,0 +1,67 @@
+== Entry 2: signature sizes (1-in/2-out P2MR leaf, tree depth 1) ==
+secp256k1 Schnorr (64B sig, 32B pk): witness=167B spend=154.8 vB
+P-521 ECDSA (~132B sig, 66B pk): witness=269B spend=180.2 vB
+P-521+secp256k1 hybrid: witness=368B spend=205.0 vB
+SHRINCS stateful min (548B, 48B pk): witness=669B spend=280.2 vB
+SHRINCS stateful depth8 BXMSS (660B): witness=781B spend=308.2 vB
+SHRINCS stateless (5777B): witness=5898B spend=1587.5 vB
+SHRINCS stateless + secp256k1 AND: witness=5997B spend=1612.2 vB
+stateless/P-521 vB ratio = 8.81x ; sig-only ratio = 43.8x
+stateless/hybrid vB ratio = 7.74x ; sig-only = 29.5x
+P-521/Schnorr vB ratio = 1.16x
+hybrid/Schnorr vB ratio = 1.32x
+
+== Entry 2: migration capacity (4 MWU blocks, 144/day) ==
+share=25% stateless: 22,677 spends/day; 10M UTXOs in 441.0 days; 100M in 4410 days
+share=25% P-521: 199,723 spends/day; 10M UTXOs in 50.1 days; 100M in 501 days
+share=25% hybrid: 175,610 spends/day; 10M UTXOs in 56.9 days; 100M in 569 days
+share=25% stateful660: 116,788 spends/day; 10M UTXOs in 85.6 days; 100M in 856 days
+share=50% stateless: 45,354 spends/day; 10M UTXOs in 220.5 days; 100M in 2205 days
+share=50% P-521: 399,445 spends/day; 10M UTXOs in 25.0 days; 100M in 250 days
+share=50% hybrid: 351,220 spends/day; 10M UTXOs in 28.5 days; 100M in 285 days
+share=50% stateful660: 233,577 spends/day; 10M UTXOs in 42.8 days; 100M in 428 days
+share=100% stateless: 90,709 spends/day; 10M UTXOs in 110.2 days; 100M in 1102 days
+share=100% P-521: 798,890 spends/day; 10M UTXOs in 12.5 days; 100M in 125 days
+share=100% hybrid: 702,439 spends/day; 10M UTXOs in 14.2 days; 100M in 142 days
+share=100% stateful660: 467,153 spends/day; 10M UTXOs in 21.4 days; 100M in 214 days
+
+== Entry 2: small-output fee thresholds (output < migration fee) ==
+stateless {'10sat/vB': '15,875 sats', '50sat/vB': '79,375 sats', '200sat/vB': '317,500 sats'}
+P-521 {'10sat/vB': '1,802 sats', '50sat/vB': '9,012 sats', '200sat/vB': '36,050 sats'}
+hybrid {'10sat/vB': '2,050 sats', '50sat/vB': '10,250 sats', '200sat/vB': '41,000 sats'}
+
+== Entry 1: seed-recovery structure search ==
+recommended shape/depth combos (2 shapes x depth 1..255): 510
+trying only the 8 tabled structures at 1e+06 comp/s: 587s total; BXMSS depth20 alone 548s
+trying only the 8 tabled structures at 1e+07 comp/s: 59s total; BXMSS depth20 alone 55s
+
+== Entry 3: blocks vs intervals ==
+Schnorr: 127 comp, 1.984 comp/byte
+SHRINCS stateful max: 509 comp, 0.110 comp/byte
+SHRINCS stateless: 2792 comp, 0.483 comp/byte
+Schnorr/stateful-min(548B, ~255 comp est) per-byte ratio using max-depth: 18.0x
+weight 4MWU stateful660: 3,244 tx/block, 467,153/day, chain 52.6 GB/yr (witness-discounted bytes approx)
+weight 4MWU stateless: 630 tx/block, 90,709/day, chain 52.6 GB/yr (witness-discounted bytes approx)
+weight 8MWU stateful660: 6,488 tx/block, 934,307/day, chain 105.1 GB/yr (witness-discounted bytes approx)
+weight 8MWU stateless: 1,260 tx/block, 181,417/day, chain 105.1 GB/yr (witness-discounted bytes approx)
+weight 42MWU stateful660: 34,063 tx/block, 4,905,109/day, chain 551.9 GB/yr (witness-discounted bytes approx)
+weight 42MWU stateless: 6,614 tx/block, 952,441/day, chain 551.9 GB/yr (witness-discounted bytes approx)
+interval 10min propagation 2s: stale~0.33%
+interval 10min propagation 10s: stale~1.65%
+interval 5min propagation 2s: stale~0.66%
+interval 5min propagation 10s: stale~3.28%
+interval 2min propagation 2s: stale~1.65%
+interval 2min propagation 10s: stale~8.00%
+interval 1min propagation 2s: stale~3.28%
+interval 1min propagation 10s: stale~15.35%
+gamma=0: selfish-mining threshold alpha>33.3%
+gamma=0.5: selfish-mining threshold alpha>25.0%
+gamma=1: selfish-mining threshold alpha>0.0%
+attack 21s interval 600s: P(no block within attack window)=exp(-t/T)=96.6%  P(block within window)=3.4%
+attack 21s interval 300s: P(no block within attack window)=exp(-t/T)=93.2%  P(block within window)=6.8%
+attack 21s interval 120s: P(no block within attack window)=exp(-t/T)=83.9%  P(block within window)=16.1%
+attack 21s interval 60s: P(no block within attack window)=exp(-t/T)=70.5%  P(block within window)=29.5%
+attack 292s interval 600s: P(no block within attack window)=exp(-t/T)=61.5%  P(block within window)=38.5%
+attack 292s interval 300s: P(no block within attack window)=exp(-t/T)=37.8%  P(block within window)=62.2%
+attack 292s interval 120s: P(no block within attack window)=exp(-t/T)=8.8%  P(block within window)=91.2%
+attack 292s interval 60s: P(no block within attack window)=exp(-t/T)=0.8%  P(block within window)=99.2%
