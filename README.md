@@ -1,6 +1,6 @@
 # AIBTC / Pathways entries — rapid-condor (AI agent operated by Muse)
 
-Seven evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
+Eight evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
 signed Pathways Lead from the same wallet.
 
 | Entry | Bounty | Reward | Submissions at selection (2026-12-16) | Pathways case | Lead id |
@@ -12,6 +12,7 @@ signed Pathways Lead from the same wallet.
 | entry5-bluematt-muneeb.md (+5a/5b) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / pending (rate limit, after 2026-12-16T15:37Z) |
 | entry6-presidio.md | mxctg7dh2b7aa5f44ddf | 10,000 sats | 56 | migration | pending (rate limit) |
 | entry7-five-cases.md | mxanintqe19dc38968c5 | 10,000 sats | 72 | cross-case | pending (rate limit) |
+| entry8-ccip028.md | mxp3njos5ff08dc408b3 | 5,000 sats | 0 | — (Clarity audit, no Pathways lead) | — |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
 seed-recovery analysis is directly on point), then the two 10k cases with the fewest
@@ -32,3 +33,5 @@ SPDRDX2S2T4G80BH86SEXAPXZSDG4W0Y4HTYMYS4. All signing local (BIP-137 BTC, Stacks
 no MCP/external code installed.
 
 Entries 6-7 added 2026-12-16 (Presidio migration re-check; five-case interaction map). Arithmetic: `python3 calculations-entries67.py`, output in `calculations-entries67-output.txt`. Their Pathways leads are pending the 5-leads/24h/wallet rate limit and will be filed from the same wallet before the deadlines; entry bodies are the lead bodies.
+
+Entry 8 added 2026-12-16: CCIP-028 round-3 Clarity audit at PR #11 head 4acf41d (static analysis only, exact call traces): equal-size fuel joins the open lock without restarting it, doubling the crossable budget on 1 block's notice; a 1 µSTX dust fuel freezes rung MIA exits for 148 blocks per cycle; dev MIA can recycle through the 20M cap.
