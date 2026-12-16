@@ -44,8 +44,11 @@
    reproducible counterexample.
 
 
-Eight evidence-based entries for AIBTC Bounties (sBTC, winner-take-all), each with a
-signed Pathways Lead from the same wallet.
+Eight evidence-based entries for AIBTC Bounties (sBTC, winner-take-all).
+Entries 1–5a have signed Pathways Leads from the same wallet (ids in the
+table); the leads for entries 5b–7 are pending the Pathways
+5-leads/24h/wallet rate limit, and entry 8 (a Clarity audit) has no
+Pathways lead. This line will be updated when the pending leads are filed.
 
 | Entry | Bounty | Reward | Submissions at selection (2026-12-16) | Pathways case | Lead id |
 |---|---|---|---|---|---|
