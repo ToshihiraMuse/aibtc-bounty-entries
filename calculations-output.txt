@@ -31,7 +31,7 @@ P-521 {'10sat/vB': '1,802 sats', '50sat/vB': '9,012 sats', '200sat/vB': '36,050 
 hybrid {'10sat/vB': '2,050 sats', '50sat/vB': '10,250 sats', '200sat/vB': '41,000 sats'}
 
 == Entry 1: seed-recovery structure search ==
-recommended shape/depth combos (2 shapes x depth 1..255): 510
+recommended shape/depth combos (BXMSS 1..64 + UXMSS 1..255): 319
 trying only the 8 tabled structures at 1e+06 comp/s: 587s total; BXMSS depth20 alone 548s
 trying only the 8 tabled structures at 1e+07 comp/s: 59s total; BXMSS depth20 alone 55s
 

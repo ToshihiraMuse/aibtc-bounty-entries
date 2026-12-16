@@ -1,0 +1,10 @@
+# Never publish internal memos or credential material from this repo.
+PUSH-MEMO.md
+*credentials*
+.env
+.env.*
+*.pem
+*.key
+*secret*
+*private-key*
+__pycache__/

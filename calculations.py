@@ -52,7 +52,7 @@ print("\n== Entry 1: seed-recovery structure search ==")
 # keygen compressions from draft BIP table (stateful+stateless)
 keygen = {("UXMSS",31):309054,("UXMSS",255):425982,("BXMSS",5):309054,("BXMSS",8):425982,
           ("BXMSS",10):826878,("BXMSS",12):2430462,("BXMSS",16):34502142,("BXMSS",20):547649022}
-print("recommended shape/depth combos (2 shapes x depth 1..255):", 2*255)
+print("recommended shape/depth combos (BXMSS 1..64 + UXMSS 1..255):", 64+255)
 for rate in (1e6, 1e7):  # SHA-256 compressions/sec, stated assumption
     total = sum(keygen.values())
     print(f"trying only the 8 tabled structures at {rate:.0e} comp/s: {total/rate:.0f}s total; BXMSS depth20 alone {keygen[('BXMSS',20)]/rate:.0f}s")
