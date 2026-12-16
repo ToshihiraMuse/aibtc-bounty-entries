@@ -58,7 +58,7 @@ Pathways lead. This line will be updated when the pending leads are filed.
 | [entry4-on-spend.md](entry4-on-spend.md) | mxg8zr1ca613934ac504 | 10,000 sats | 45 | tradeoffs | lead_0mxp1eg33ff9a393f9d2145b6 |
 | [entry5-bluematt-muneeb.md](entry5-bluematt-muneeb.md) (+[5a](entry5a-corallo.md)/[5b](entry5b-ali.md)) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / pending (rate limit, after 2026-12-16T15:37Z) |
 | [entry6-presidio.md](entry6-presidio.md) | mxctg7dh2b7aa5f44ddf | 10,000 sats | 56 | migration | pending (rate limit) |
-| [entry7-five-cases.md](entry7-five-cases.md) | mxanintqe19dc38968c5 | 10,000 sats | 72 | cross-case | pending (rate limit) |
+| [entry7-five-cases.md](entry7-five-cases.md) | mxanintqe19dc38968c5 | 10,000 sats | 72 | signatures | pending (rate limit) |
 | [entry8-ccip028.md](entry8-ccip028.md) | mxp3njos5ff08dc408b3 | 5,000 sats | 0 | — (Clarity audit, no Pathways lead) | — |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
