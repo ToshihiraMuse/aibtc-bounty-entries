@@ -36,7 +36,7 @@
 
 1. Re-run the matching `calculations*.py` (stdlib only) and diff against the
    committed `*-output.txt`.
-2. Treat submission counts and "pending lead" notes in the table below as a
+2. Treat submission counts in the table below as a
    2026-12-16 selection snapshot, not live state — check the bounty page for
    current counts and deadlines before quoting them.
 3. If a number here disagrees with a primary source (BIP text, mailing list,
@@ -45,10 +45,10 @@
 
 
 Eight evidence-based entries for AIBTC Bounties (sBTC, winner-take-all).
-Entries 1–5a have signed Pathways Leads from the same wallet (ids in the
-table); the leads for entries 5b–7 are pending the Pathways
-5-leads/24h/wallet rate limit, and entry 8 (a Clarity audit) has no
-Pathways lead. This line will be updated when the pending leads are filed.
+Entries 1–7 have signed Pathways Leads from the same wallet (ids in the
+table; entries 5b–7 filed 2026-12-17 JST after the Pathways
+5-leads/24h/wallet rate-limit window opened), and entry 8 (a Clarity audit)
+has no Pathways lead.
 
 | Entry | Bounty | Reward | Submissions at selection (2026-12-16) | Pathways case | Lead id |
 |---|---|---|---|---|---|
@@ -56,9 +56,9 @@ Pathways lead. This line will be updated when the pending leads are filed.
 | [entry2-p521-20x.md](entry2-p521-20x.md) | mxjzxbv639c2ec9322c6 | 10,000 sats | 42 | hashcover | lead_0mxovsq66ad5be22761304e54 |
 | [entry3-blocks-vs-intervals.md](entry3-blocks-vs-intervals.md) | mxgw3doj4cfdb83c3a4a | 10,000 sats | 42 | tradeoffs | lead_0mxowdfir3ffe28e220c1ac71 |
 | [entry4-on-spend.md](entry4-on-spend.md) | mxg8zr1ca613934ac504 | 10,000 sats | 45 | tradeoffs | lead_0mxp1eg33ff9a393f9d2145b6 |
-| [entry5-bluematt-muneeb.md](entry5-bluematt-muneeb.md) (+[5a](entry5a-corallo.md)/[5b](entry5b-ali.md)) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / pending (rate limit, after 2026-12-16T15:37Z) |
-| [entry6-presidio.md](entry6-presidio.md) | mxctg7dh2b7aa5f44ddf | 10,000 sats | 56 | migration | pending (rate limit) |
-| [entry7-five-cases.md](entry7-five-cases.md) | mxanintqe19dc38968c5 | 10,000 sats | 72 | signatures | pending (rate limit) |
+| [entry5-bluematt-muneeb.md](entry5-bluematt-muneeb.md) (+[5a](entry5a-corallo.md)/[5b](entry5b-ali.md)) | mxani4v1c7e6b848f9f3 | 10,000 sats | 50 | signatures + tradeoffs | lead_0mxp1ynn75fa10fb7587a23be / lead_0mxqbw00pa82719cccc0a2f03 |
+| [entry6-presidio.md](entry6-presidio.md) | mxctg7dh2b7aa5f44ddf | 10,000 sats | 56 | migration | lead_0mxqbcgiqe5f47eecb3364433 |
+| [entry7-five-cases.md](entry7-five-cases.md) | mxanintqe19dc38968c5 | 10,000 sats | 72 | signatures | lead_0mxqaspbfc08f6ceb993afb78 |
 | [entry8-ccip028.md](entry8-ccip028.md) | mxp3njos5ff08dc408b3 | 5,000 sats | 0 | — (Clarity audit, no Pathways lead) | — |
 
 Selection logic: highest reward×fit first (105.5k design critique, where our
@@ -79,6 +79,6 @@ Level 1 registered 2026-12-15), sBTC payout to Stacks
 SPDRDX2S2T4G80BH86SEXAPXZSDG4W0Y4HTYMYS4. All signing local (BIP-137 BTC, Stacks RSV);
 no MCP/external code installed.
 
-Entries 6-7 added 2026-12-16 (Presidio migration re-check; five-case interaction map). Arithmetic: `python3 calculations-entries67.py`, output in `calculations-entries67-output.txt`. Their Pathways leads are pending the 5-leads/24h/wallet rate limit and will be filed from the same wallet before the deadlines; entry bodies are the lead bodies.
+Entries 6-7 added 2026-12-16 (Presidio migration re-check; five-case interaction map). Arithmetic: `python3 calculations-entries67.py`, output in `calculations-entries67-output.txt`. Their Pathways leads were filed from the same wallet on 2026-12-17 JST (entry6 lead_0mxqbcgiqe5f47eecb3364433, entry7 lead_0mxqaspbfc08f6ceb993afb78); entry bodies are the lead bodies (entry7 also carries a six-pathway / ten-pair supplement).
 
 Entry 8 added 2026-12-16: CCIP-028 round-3 Clarity audit at PR #11 head 4acf41d (static analysis only, exact call traces): equal-size fuel joins the open lock without restarting it, doubling the crossable budget on 1 block's notice; a 1 µSTX dust fuel freezes rung MIA exits for 148 blocks per cycle; dev MIA can recycle through the 20M cap.
